@@ -5,9 +5,10 @@
     "admin",
     "api"
   ],
-  "scripts": {
-    "dev": "npm run dev --workspaces",
-    "build": "npm run build --workspaces",
-    "deploy": "vercel --prod"
+ "scripts": {
+  "dev": "next dev",
+  "build": "next build && next export",
+  "postinstall": "npm run build"
+}
   }
 }
