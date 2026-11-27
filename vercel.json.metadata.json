@@ -1,6 +1,6 @@
 {
-  "summary":  "Corrected vercel.json for BASH CRM",
-  "updatedAt":  "2026-11-27T11:18:09.850311500Z",
-  "requestFeedback":  true,
-  "userFacing":  true
+  "summary": "Vercel configuration for BASH CRM (includes API routing)",
+  "updatedAt": "2026-11-27T09:54:04.671325100Z",
+  "requestFeedback": true,
+  "userFacing": true
 }
