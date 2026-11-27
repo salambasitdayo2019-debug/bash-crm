@@ -1,0 +1,7 @@
+{
+  "name": "api",
+  "main": "index.js",
+  "engines": { "node": "20" },
+  "type": "commonjs",
+  "dependencies": {}
+}
