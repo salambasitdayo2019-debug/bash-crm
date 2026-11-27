@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "admin/next.config.js", "use": "@vercel/next" },
+    { "src": "api/**/*.js", "use": "@vercel/node" }
+  ]
+}
